@@ -1,0 +1,18 @@
+{
+    "model_name": "Random Forest Regressor",
+    "version": "1.0",
+    "mae": 7171.770369472789,
+    "rmse": 12853.727103236406,
+    "r2": 0.8729246403148011,
+    "target": "price_inr",
+    "features": [
+        "ram_gb",
+        "storage_gb",
+        "battery_mah",
+        "display_size",
+        "is_5g",
+        "brand_encoded",
+        "chipset_encoded",
+        "display_encoded"
+    ]
+}
